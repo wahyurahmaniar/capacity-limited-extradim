@@ -1,7 +1,7 @@
 # Capacity-limited quantum observation of extra spatial dimensions
 
 Code and data for the article *Capacity-Limited Quantum Observation of Extra
-Spatial Dimensions* by Wahyu Rahmaniar (Institute of Science Tokyo). The
+Spatial Dimensions* by Wahyu Rahmaniar. The
 scripts reproduce every number quoted in the article and all of its figures.
 
 <p align="center">
