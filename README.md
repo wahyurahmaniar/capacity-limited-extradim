@@ -1,12 +1,23 @@
 # Capacity-limited quantum observation of extra spatial dimensions
 
 Code and data for the article *Capacity-Limited Quantum Observation of Extra
-Spatial Dimensions* by Wahyu Rahmaniar. The
+Spatial Dimensions* by Wahyu Rahmaniar (Institute of Science Tokyo). The
 scripts reproduce every number quoted in the article and all of its figures.
 
 <p align="center">
   <img src="figures/GA_extradim.png" width="760" alt="Graphical abstract: a detector confined at one point of a compact extra dimension sees only the bright mode; its outcomes enter a record of M bits; the record decides whether a signature is measurable, present in the detector but lost by the record, or indistinguishable.">
 </p>
+
+Some theories hold that space has more than three dimensions, the extra ones
+curled up so small that everyday experience misses them. Any test of the idea
+is made with instruments that live in our three dimensions, and every
+conclusion they reach rests on a finite record of measurement outcomes. The
+paper asks what such an observer can actually learn: whether it can tell that
+extra dimensions exist, whether it can tell their directions apart, and
+whether it can rebuild what happened inside them. The answer depends on four
+things together: the spectrum of the extra dimensions, the way the detectors
+couple to the field, the information the record keeps, and what can be
+recovered from that record.
 
 A detector confined to the three large dimensions couples to a Kaluza–Klein
 field only through the bright modes, the combinations that are nonzero at its
