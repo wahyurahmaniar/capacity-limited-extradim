@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Figures produced by the scripts; only figures/GA_extradim.png is tracked
+figures/fig*.png
+figures/GA_extradim.pdf
+
+# Operating systems
+.DS_Store
+Thumbs.db

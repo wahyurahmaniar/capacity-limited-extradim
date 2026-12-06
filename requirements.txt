@@ -1,0 +1,5 @@
+# Tested with Python 3.13.18 and the versions in brackets.
+numpy>=2.0    # [2.5.3] np.trapezoid needs NumPy 2.0
+scipy         # [1.18.1]
+matplotlib    # [3.11.2]
+sympy         # [1.14.0] eqcheck.py only

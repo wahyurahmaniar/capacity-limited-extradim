@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: Capacity-Limited Quantum Observation of Extra Spatial Dimensions"
+abstract: >-
+  Scripts that reproduce every number and figure of the article
+  Capacity-Limited Quantum Observation of Extra Spatial Dimensions.
+repository-code: "https://github.com/wahyurahmaniar/capacity-limited-extradim"
+url: "https://github.com/wahyurahmaniar/capacity-limited-extradim"
+authors:
+  - family-names: Rahmaniar
+    given-names: Wahyu
+    orcid: "https://orcid.org/0000-0002-6902-5455"
+    affiliation: "Institute of Integrated Research, Institute of Science Tokyo"
+keywords:
+  - extra dimensions
+  - Kaluza-Klein spectrum
+  - Unruh-DeWitt detector
+  - quantum channels
+  - Holevo capacity
+  - recoverability
